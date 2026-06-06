@@ -1,0 +1,25 @@
+# Godot editor cache
+.godot/
+
+# Imported/generated local cache
+.import/
+imported/
+
+# Build outputs
+build/
+dist/
+exports/
+*.exe
+*.pck
+*.zip
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local logs/temp
+*.log
+tmp/
